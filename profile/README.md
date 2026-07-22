@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://glassdocs.site">Website</a> ·
+  <a href="https://docs.glassdocs.site">Documentation</a> ·
   <a href="https://glassdocs.site/download.html">Install the extension</a> ·
   <a href="https://glassdocs.site/hosting.html">Hosting</a>
 </p>
@@ -30,12 +31,16 @@ Three roles, three verbs. The loop runs the same whether the writer is a teammat
 
 The docs become the contract for what is in your codebase: enforced, not aspirational.
 
-## Drop-In For Any Repo
+## What's in this org
 
-No build step. No framework. One command scaffolds the docs shell and the agent instructions that tell every contributor how to write into it. The Glassdocs extension feeds approved docs back into the next contributor's session, whether that is a teammate or an AI prompt.
+- [`kb-template`](https://github.com/Glassdocs/kb-template) — start a knowledge base: pure Markdown + `mkdocs.yml`, built with Zensical, private by default.
+- [`publisher`](https://github.com/Glassdocs/publisher) — the reusable, secure-by-default workflow that publishes a KB to Cloudflare Pages (fail-closed access, verify-or-rollback; explicit `public: true` opt-in for world-readable docs).
+- [`docs`](https://github.com/Glassdocs/docs) — the product documentation, itself a public Glassdocs KB at [docs.glassdocs.site](https://docs.glassdocs.site).
+
+The GlassDocs browser extension adds the chat-and-edit layer on top: open a published docs page, ask about it, and propose edits straight back to its repo.
 
 ## Brand
 
-Assets and usage live in [`glassdocs/brand`](https://github.com/Glassdocs/glassdocs/tree/main/brand). The mark is a pane of glass with a document cut into it: transparency (glass) plus a page (docs), software you can actually see.
+The mark is a pane of glass with a document cut into it: transparency (glass) plus a page (docs), software you can actually see.
 
 <p align="center"><sub>Built by <a href="https://www.rocketlab.com.au">Rocket Lab</a>.</sub></p>
